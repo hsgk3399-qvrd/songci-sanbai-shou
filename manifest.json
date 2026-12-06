@@ -1,0 +1,222 @@
+{
+  "name": "宋词三百首",
+  "count": 24,
+  "works": [
+    {
+      "no": "001",
+      "author": "赵佶",
+      "cipai": "燕山亭",
+      "title": "赵佶·燕山亭",
+      "video": "videos/001_赵佶_燕山亭.mp4",
+      "cover": "covers/001_赵佶_燕山亭.png",
+      "size_mb": 40.6
+    },
+    {
+      "no": "002",
+      "author": "钱惟演",
+      "cipai": "木兰花",
+      "title": "钱惟演·木兰花",
+      "video": "videos/002_钱惟演_木兰花.mp4",
+      "cover": "covers/002_钱惟演_木兰花.png",
+      "size_mb": 133.7
+    },
+    {
+      "no": "003",
+      "author": "范仲淹",
+      "cipai": "渔家傲",
+      "title": "范仲淹·渔家傲",
+      "video": "videos/003_范仲淹_渔家傲.mp4",
+      "cover": "covers/003_范仲淹_渔家傲.png",
+      "size_mb": 21.1
+    },
+    {
+      "no": "004",
+      "author": "范仲淹",
+      "cipai": "苏幕遮",
+      "title": "范仲淹·苏幕遮",
+      "video": "videos/004_范仲淹_苏幕遮.mp4",
+      "cover": "covers/004_范仲淹_苏幕遮.png",
+      "size_mb": 106.1
+    },
+    {
+      "no": "005",
+      "author": "范仲淹",
+      "cipai": "御街行",
+      "title": "范仲淹·御街行",
+      "video": "videos/005_范仲淹_御街行.mp4",
+      "cover": "covers/005_范仲淹_御街行.png",
+      "size_mb": 67.8
+    },
+    {
+      "no": "006",
+      "author": "张先",
+      "cipai": "千秋岁",
+      "title": "张先·千秋岁",
+      "video": "videos/006_张先_千秋岁.mp4",
+      "cover": "covers/006_张先_千秋岁.png",
+      "size_mb": 35.3
+    },
+    {
+      "no": "007",
+      "author": "张先",
+      "cipai": "菩萨蛮",
+      "title": "张先·菩萨蛮",
+      "video": "videos/007_张先_菩萨蛮.mp4",
+      "cover": "covers/007_张先_菩萨蛮.png",
+      "size_mb": 27.3
+    },
+    {
+      "no": "008",
+      "author": "张先",
+      "cipai": "醉垂鞭",
+      "title": "张先·醉垂鞭",
+      "video": "videos/008_张先_醉垂鞭.mp4",
+      "cover": "covers/008_张先_醉垂鞭.png",
+      "size_mb": 28.1
+    },
+    {
+      "no": "009",
+      "author": "张先",
+      "cipai": "一丛花",
+      "title": "张先·一丛花",
+      "video": "videos/009_张先_一丛花.mp4",
+      "cover": "covers/009_张先_一丛花.png",
+      "size_mb": 108.1
+    },
+    {
+      "no": "010",
+      "author": "张先",
+      "cipai": "天仙子",
+      "title": "张先·天仙子",
+      "video": "videos/010_张先_天仙子.mp4",
+      "cover": "covers/010_张先_天仙子.png",
+      "size_mb": 58.7
+    },
+    {
+      "no": "011",
+      "author": "张先",
+      "cipai": "青门引",
+      "title": "张先·青门引",
+      "video": "videos/011_张先_青门引.mp4",
+      "cover": "covers/011_张先_青门引.png",
+      "size_mb": 12.9
+    },
+    {
+      "no": "012",
+      "author": "晏殊",
+      "cipai": "浣溪沙",
+      "title": "晏殊·浣溪沙",
+      "video": "videos/012_晏殊_浣溪沙.mp4",
+      "cover": "covers/012_晏殊_浣溪沙.png",
+      "size_mb": 34.4
+    },
+    {
+      "no": "013",
+      "author": "晏殊",
+      "cipai": "浣溪沙",
+      "title": "晏殊·浣溪沙",
+      "video": "videos/013_晏殊_浣溪沙.mp4",
+      "cover": "covers/013_晏殊_浣溪沙.png",
+      "size_mb": 23.5
+    },
+    {
+      "no": "014",
+      "author": "晏殊",
+      "cipai": "清平乐",
+      "title": "晏殊·清平乐",
+      "video": "videos/014_晏殊_清平乐.mp4",
+      "cover": "covers/014_晏殊_清平乐.png",
+      "size_mb": 35.5
+    },
+    {
+      "no": "015",
+      "author": "晏殊",
+      "cipai": "清平乐",
+      "title": "晏殊·清平乐",
+      "video": "videos/015_晏殊_清平乐.mp4",
+      "cover": "covers/015_晏殊_清平乐.png",
+      "size_mb": 3.2
+    },
+    {
+      "no": "016",
+      "author": "晏殊",
+      "cipai": "木兰花",
+      "title": "晏殊·木兰花",
+      "video": "videos/016_晏殊_木兰花.mp4",
+      "cover": "covers/016_晏殊_木兰花.png",
+      "size_mb": 7.1
+    },
+    {
+      "no": "017",
+      "author": "晏殊",
+      "cipai": "木兰花",
+      "title": "晏殊·木兰花",
+      "video": "videos/017_晏殊_木兰花.mp4",
+      "cover": "covers/017_晏殊_木兰花.png",
+      "size_mb": 5.8
+    },
+    {
+      "no": "018",
+      "author": "晏殊",
+      "cipai": "木兰花",
+      "title": "晏殊·木兰花",
+      "video": "videos/018_晏殊_木兰花.mp4",
+      "cover": "covers/018_晏殊_木兰花.png",
+      "size_mb": 15.0
+    },
+    {
+      "no": "019",
+      "author": "晏殊",
+      "cipai": "踏莎行",
+      "title": "晏殊·踏莎行",
+      "video": "videos/019_晏殊_踏莎行.mp4",
+      "cover": "covers/019_晏殊_踏莎行.png",
+      "size_mb": 12.2
+    },
+    {
+      "no": "020",
+      "author": "晏殊",
+      "cipai": "踏莎行",
+      "title": "晏殊·踏莎行",
+      "video": "videos/020_晏殊_踏莎行.mp4",
+      "cover": "covers/020_晏殊_踏莎行.png",
+      "size_mb": 39.8
+    },
+    {
+      "no": "021",
+      "author": "晏殊",
+      "cipai": "蝶恋花",
+      "title": "晏殊·蝶恋花",
+      "video": "videos/021_晏殊_蝶恋花.mp4",
+      "cover": "covers/021_晏殊_蝶恋花.png",
+      "size_mb": 13.7
+    },
+    {
+      "no": "022",
+      "author": "韩缜",
+      "cipai": "凤箫吟",
+      "title": "韩缜·凤箫吟",
+      "video": "videos/022_韩缜_凤箫吟.mp4",
+      "cover": "covers/022_韩缜_凤箫吟.png",
+      "size_mb": 10.6
+    },
+    {
+      "no": "023",
+      "author": "宋祁",
+      "cipai": "木兰花",
+      "title": "宋祁·木兰花",
+      "video": "videos/023_宋祁_木兰花.mp4",
+      "cover": "covers/023_宋祁_木兰花.png",
+      "size_mb": 3.8
+    },
+    {
+      "no": "072",
+      "author": "苏轼",
+      "cipai": "定风波",
+      "title": "苏轼·定风波",
+      "video": "videos/072_苏轼_定风波.mp4",
+      "cover": "covers/072_苏轼_定风波.png",
+      "size_mb": 20.3
+    }
+  ]
+}
