@@ -1,6 +1,6 @@
 {
   "name": "宋词三百首",
-  "count": 24,
+  "count": 25,
   "works": [
     {
       "no": "001",
@@ -108,7 +108,7 @@
       "title": "晏殊·浣溪沙",
       "video": "videos/012_晏殊_浣溪沙.mp4",
       "cover": "covers/012_晏殊_浣溪沙.png",
-      "size_mb": 34.4
+      "size_mb": 52.0
     },
     {
       "no": "013",
@@ -117,7 +117,7 @@
       "title": "晏殊·浣溪沙",
       "video": "videos/013_晏殊_浣溪沙.mp4",
       "cover": "covers/013_晏殊_浣溪沙.png",
-      "size_mb": 23.5
+      "size_mb": 36.3
     },
     {
       "no": "014",
@@ -126,7 +126,7 @@
       "title": "晏殊·清平乐",
       "video": "videos/014_晏殊_清平乐.mp4",
       "cover": "covers/014_晏殊_清平乐.png",
-      "size_mb": 35.5
+      "size_mb": 54.3
     },
     {
       "no": "015",
@@ -135,7 +135,7 @@
       "title": "晏殊·清平乐",
       "video": "videos/015_晏殊_清平乐.mp4",
       "cover": "covers/015_晏殊_清平乐.png",
-      "size_mb": 3.2
+      "size_mb": 3.6
     },
     {
       "no": "016",
@@ -144,7 +144,7 @@
       "title": "晏殊·木兰花",
       "video": "videos/016_晏殊_木兰花.mp4",
       "cover": "covers/016_晏殊_木兰花.png",
-      "size_mb": 7.1
+      "size_mb": 18.8
     },
     {
       "no": "017",
@@ -153,7 +153,7 @@
       "title": "晏殊·木兰花",
       "video": "videos/017_晏殊_木兰花.mp4",
       "cover": "covers/017_晏殊_木兰花.png",
-      "size_mb": 5.8
+      "size_mb": 11.3
     },
     {
       "no": "018",
@@ -162,7 +162,7 @@
       "title": "晏殊·木兰花",
       "video": "videos/018_晏殊_木兰花.mp4",
       "cover": "covers/018_晏殊_木兰花.png",
-      "size_mb": 15.0
+      "size_mb": 15.9
     },
     {
       "no": "019",
@@ -207,7 +207,16 @@
       "title": "宋祁·木兰花",
       "video": "videos/023_宋祁_木兰花.mp4",
       "cover": "covers/023_宋祁_木兰花.png",
-      "size_mb": 3.8
+      "size_mb": 4.6
+    },
+    {
+      "no": "024",
+      "author": "欧阳修",
+      "cipai": "采桑子",
+      "title": "欧阳修·采桑子",
+      "video": "videos/024_欧阳修_采桑子.mp4",
+      "cover": "covers/024_欧阳修_采桑子.png",
+      "size_mb": 3.7
     },
     {
       "no": "072",

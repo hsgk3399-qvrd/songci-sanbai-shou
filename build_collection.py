@@ -26,7 +26,8 @@ def parse_entry(name):
 def pick_video(d):
     # 优先 16:9 成片；否则退回 video.mp4；再退回任意 mp4
     out = os.path.join(d, "out")
-    for fn in ["video-16x9.mp4", "video-16x9-1080p.mp4", "video.mp4"]:
+    # 优先 1080p 原画质；很多项目的 video-16x9.mp4 其实是 960x540 低清版
+    for fn in ["video-16x9-1080p.mp4", "video-16x9.mp4", "video.mp4"]:
         p = os.path.join(out, fn)
         if os.path.isfile(p):
             return p
